@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow, noarchive, noimageindex">
+  <meta name="referrer" content="no-referrer">
+  <title>GLP-1 Receptor Binding Mechanisms · Neil Banahatti</title>
+  <meta name="description" content="GLP-1 Receptor Binding Mechanisms, published, Vanderbilt Young Scientist Journal">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='13' fill='white' stroke='%23141414' stroke-width='3'/%3E%3Cpath d='M16 3a13 13 0 0 1 0 26z' fill='%23141414'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&amp;family=JetBrains+Mono&amp;display=swap">
+  <link rel="stylesheet" href="../style.css">
+  <script src="../site.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="brand">
+      <a href="../index.html">neil</a>
+      <button class="theme-toggle" type="button" aria-label="Toggle light and dark mode">◑</button>
+    </div>
+    <nav class="site-nav" aria-label="Site">
+      <time class="clock"></time>
+      <a href="../index.html">home</a>
+    </nav>
+  </header>
+
+  <main class="page">
+    <h1>Molecular and Computational Characterization of GLP-1 Receptor–Agonist Binding Mechanisms for Rational Therapeutic Design</h1>
+    <p class="meta">Published in Vanderbilt Young Scientist Journal</p>
+    <p class="figure"><img src="../images/glp1-binding.png" width="1200" height="800" alt="Exenatide, liraglutide, semaglutide and lixisenatide, in red, docked to the GLP-1 receptor, in purple"></p>
+    <div class="body">
+      <p>GLP-1 drugs have changed obesity treatment, but they're expensive and drug companies rarely publish how they actually bind the receptor. So I built a computational pipeline to look at it myself. I modeled the receptor and four approved drugs (liraglutide, semaglutide, exenatide, lixisenatide) with AlphaFold, predicted the binding pocket with PrankWeb, docked each drug with HDOCK, and then estimated binding energy with PRODIGY and mapped every contact with PLIP.</p>
+      <p>All four drugs sit in the same pocket, but liraglutide held on the tightest (−14.5 kcal/mol), mostly because its fatty-acid tail grips the receptor surface. I then designed mutated versions of liraglutide, and a couple beat the original, with the best (F6R, V26H) reaching −15.6 kcal/mol. I also screened the sequences with AmyloGram so the new designs wouldn't be more likely to clump together.</p>
+    </div>
+    <ul class="tags" aria-label="Tags">
+      <li>drug design</li>
+      <li>molecular docking</li>
+      <li>structural biology</li>
+      <li>AlphaFold</li>
+    </ul>
+    <p class="links">
+      <a href="https://www.vanderbilt.edu/youngscientistjournal/article/molecular-and-computational-characterization-of-glp-1-receptor-agonist-binding-mechanisms-for-rational-therapeutic-design/" target="_blank" rel="noopener">Read the article ↗</a>
+      <a href="../materials/vanderbilt-glp1-article.pdf" target="_blank" rel="noopener">PDF ↗</a>
+    </p>
+  </main>
+
+  <footer class="site-footer">
+    <span>© 2026 Neil Banahatti</span>
+    <a href="mailto:neilb@unc.edu">reach out → neilb@unc.edu</a>
+  </footer>
+</body>
+</html>
